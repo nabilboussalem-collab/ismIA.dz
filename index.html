@@ -4,144 +4,81 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>منظومة اسـمـيـة (ISMIA) — من النواة إلى الشبكة</title>
-    <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Google Fonts: Cairo, Tajawal, Amiri -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Cairo:wght@600;700;800;900&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        display: ['Cairo', 'system-ui', 'sans-serif'],
-                        body: ['Tajawal', 'Cairo', 'system-ui', 'sans-serif'],
-                        quran: ['Amiri', 'serif']
-                    }
-                }
-            }
-        };
-    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Cairo:wght@600;700;800;900&family=Tajawal:wght@500;700&display=swap" rel="stylesheet">
     <style>
-        body {
-            font-family: 'Tajawal', 'Cairo', system-ui, -apple-system, sans-serif;
-        }
+        body { font-family: 'Tajawal', 'Cairo', system-ui, sans-serif; }
         .font-display { font-family: 'Cairo', system-ui, sans-serif; }
         .font-quran { font-family: 'Amiri', serif; }
-
-        /* Subtle orbital animation for the stylized SVG logo */
-        @keyframes slowSpin {
-            from { transform: rotate(0deg); }
-            to { transform: rotate(360deg); }
-        }
-        .orbit-spin {
-            transform-origin: center;
-            animation: slowSpin 24s linear infinite;
-        }
-        .orbit-spin-reverse {
-            transform-origin: center;
-            animation: slowSpin 18s linear infinite reverse;
-        }
     </style>
 </head>
 <body class="min-h-screen flex flex-col bg-gradient-to-br from-slate-50 via-emerald-50/40 to-sky-50 text-slate-900">
 
-    <!-- Main Centered Content -->
-    <main class="flex-1 flex flex-col items-center justify-center px-4 py-10 sm:py-14 max-w-5xl mx-auto w-full text-center space-y-8 sm:space-y-10">
-
-        <!-- Centered Header & Stylized Orbital Logo -->
-        <header class="space-y-4 flex flex-col items-center">
-            <!-- Stylized Logo Placeholder: Colorful orbital rings around a blue 'N' -->
-            <div class="w-28 h-28 sm:w-32 sm:h-32 rounded-3xl bg-white border border-slate-200/80 shadow-xl shadow-slate-200/60 flex items-center justify-center p-2">
-                <svg viewBox="0 0 120 120" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="شعار منظومة اسمية ISMIA">
-                    <defs>
-                        <linearGradient id="blueGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                            <stop offset="0%" stop-color="#2563eb"/>
-                            <stop offset="100%" stop-color="#0284c7"/>
-                        </linearGradient>
-                    </defs>
-                    <!-- Orbital Rings -->
-                    <g class="orbit-spin">
-                        <ellipse cx="60" cy="60" rx="48" ry="20" fill="none" stroke="#10b981" stroke-width="3.5" stroke-opacity="0.85" transform="rotate(-25 60 60)"/>
-                        <circle cx="103" cy="40" r="4" fill="#10b981"/>
-                    </g>
-                    <g class="orbit-spin-reverse">
-                        <ellipse cx="60" cy="60" rx="48" ry="20" fill="none" stroke="#f59e0b" stroke-width="3.5" stroke-opacity="0.85" transform="rotate(35 60 60)"/>
-                        <circle cx="22" cy="34" r="4" fill="#f59e0b"/>
-                    </g>
-                    <ellipse cx="60" cy="60" rx="44" ry="18" fill="none" stroke="#6366f1" stroke-width="3" stroke-opacity="0.7" transform="rotate(88 60 60)"/>
-                    <!-- Central Nucleus Circle -->
-                    <circle cx="60" cy="60" r="24" fill="url(#blueGrad)" class="shadow-inner"/>
-                    <!-- Blue/White Stylized 'N' -->
-                    <text x="60" y="69" text-anchor="middle" fill="#ffffff" font-family="Cairo, Arial, sans-serif" font-weight="900" font-size="30" direction="ltr">N</text>
-                </svg>
+    <main class="flex-1 flex flex-col items-center justify-center px-4 py-10 max-w-4xl mx-auto w-full text-center space-y-8">
+        <!-- Logo & Title -->
+        <div class="space-y-4 flex flex-col items-center">
+            <div class="w-24 h-24 sm:w-28 sm:h-28 rounded-3xl overflow-hidden bg-white border-2 border-slate-200 shadow-lg flex items-center justify-center p-1">
+                <img src="https://nabilboussalem-collab.github.io/ISMIA/Progetto%20senza%20titolo%20(32).png" alt="شعار اسمية ISMIA" class="w-full h-full object-contain">
             </div>
-
-            <div class="space-y-1.5">
-                <h1 class="font-display font-black text-3xl sm:text-5xl tracking-tight text-slate-900">
-                    منظومة <span class="text-emerald-600">اسـمـيـة</span> <span class="text-sky-700" dir="ltr">(ISMIA)</span>
+            <div>
+                <h1 class="font-display font-black text-3xl sm:text-4xl text-slate-900">
+                    منظومة <span class="text-emerald-600">اسـمـيـة</span> (ISMIA)
                 </h1>
-                <p class="text-sm sm:text-lg font-bold text-slate-600 max-w-2xl mx-auto leading-relaxed">
+                <p class="text-sm sm:text-base font-bold text-slate-600 mt-1">
                     من النواة إلى الشبكة • معمارية بيداغوجية توليدية عابرة للتخصصات
                 </p>
             </div>
-        </header>
+        </div>
 
-        <!-- Highlighted Quranic Verse Box -->
-        <section class="w-full max-w-2xl bg-gradient-to-br from-amber-50 via-white to-orange-50/50 border-2 border-amber-200 rounded-3xl px-6 py-5 shadow-sm">
-            <p class="font-quran text-2xl sm:text-4xl text-amber-950 leading-relaxed">
-                ﴿وَعَلَّمَ آدَمَ الْأَسْمَاءَ كُلَّهَا﴾
-                <span class="text-sm sm:text-base font-body font-bold text-amber-700 mr-2">[البقرة: 31]</span>
+        <!-- Quranic Foundation -->
+        <div class="bg-white/90 border border-amber-200 rounded-3xl px-6 py-4 shadow-sm max-w-2xl">
+            <p class="font-quran text-2xl sm:text-3xl text-amber-950">
+                ﴿وَعَلَّمَ آدَمَ الْأَسْمَاءَ كُلَّهَا﴾
+                <span class="text-sm font-sans text-amber-700 mr-1">[البقرة: 31]</span>
             </p>
-        </section>
+        </div>
 
-        <!-- Two Prominent Interactive Cards Side-by-Side -->
-        <section class="grid grid-cols-1 md:grid-cols-2 gap-6 w-full max-w-4xl">
-            <!-- Card 1: Secondary Education -->
-            <a href="ismia.html"
-               class="group bg-white rounded-3xl border-2 border-emerald-200 hover:border-emerald-500 p-6 sm:p-8 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 text-right flex flex-col justify-between space-y-6">
-                <div class="space-y-3">
-                    <div class="w-14 h-14 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center text-3xl shadow-inner group-hover:scale-110 transition-transform">
-                        🎓
-                    </div>
-                    <h2 class="font-display font-extrabold text-xl sm:text-2xl text-slate-900 group-hover:text-emerald-700 transition-colors">
+        <!-- Two Versions Cards -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 w-full">
+            <a href="https://nabilboussalem-collab.github.io/ISMIA/ismia.html"
+               target="_blank" rel="noopener noreferrer"
+               class="group bg-white rounded-3xl border-2 border-emerald-200 hover:border-emerald-500 p-6 shadow-sm hover:shadow-xl transition text-right flex flex-col justify-between space-y-4">
+                <div class="space-y-2">
+                    <div class="w-12 h-12 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center text-2xl font-bold">🎓</div>
+                    <h2 class="font-display font-extrabold text-xl text-slate-900 group-hover:text-emerald-700 transition">
                         نسخة التعليم الثانوي
                     </h2>
-                    <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
-                        8 مواد دراسية × 5 دروس = <strong class="text-slate-900">40 درساً تفاعلياً</strong> مع لوحة الباحث وتحليل الأداء وتصدير CSV.
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        8 مواد دراسية × 5 دروس = <strong>40 درساً تفاعلياً</strong> مع لوحة الباحث وتحليل الأداء وتصدير CSV.
                     </p>
                 </div>
-                <div class="w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-2xl bg-emerald-600 group-hover:bg-emerald-700 text-white font-display font-bold text-base shadow-md shadow-emerald-600/20 transition-colors">
-                    <span>دخول منصة الثانوي</span>
-                    <span class="group-hover:-translate-x-1 transition-transform">←</span>
+                <div class="inline-flex items-center justify-center px-5 py-2.5 rounded-2xl bg-emerald-600 group-hover:bg-emerald-700 text-white font-bold text-sm transition">
+                    دخول منصة الثانوي ←
                 </div>
             </a>
 
-            <!-- Card 2: Primary Education (Junior) -->
-            <a href="ismia_junior.html"
-               class="group bg-white rounded-3xl border-2 border-orange-200 hover:border-orange-500 p-6 sm:p-8 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 text-right flex flex-col justify-between space-y-6">
-                <div class="space-y-3">
-                    <div class="w-14 h-14 rounded-2xl bg-orange-100 text-orange-600 flex items-center justify-center text-3xl shadow-inner group-hover:scale-110 transition-transform">
-                        🧒
-                    </div>
-                    <h2 class="font-display font-extrabold text-xl sm:text-2xl text-slate-900 group-hover:text-orange-600 transition-colors">
+            <a href="https://nabilboussalem-collab.github.io/ISMIA/ismia_junior.html"
+               target="_blank" rel="noopener noreferrer"
+               class="group bg-white rounded-3xl border-2 border-orange-200 hover:border-orange-500 p-6 shadow-sm hover:shadow-xl transition text-right flex flex-col justify-between space-y-4">
+                <div class="space-y-2">
+                    <div class="w-12 h-12 rounded-2xl bg-orange-100 text-orange-600 flex items-center justify-center text-2xl font-bold">🧒</div>
+                    <h2 class="font-display font-extrabold text-xl text-slate-900 group-hover:text-orange-600 transition">
                         نسخة التعليم الابتدائي (للصغار)
                     </h2>
-                    <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
-                        4 مسارات ممتعة × 3 دروس = <strong class="text-slate-900">12 درساً تفاعلياً</strong> مع النطق الصوتي ومكافآت النجوم ولوحة المعلم.
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        4 مسارات ممتعة × 3 دروس = <strong>12 درساً تفاعلياً</strong> مع النطق الصوتي ومكافآت النجوم ولوحة المعلم.
                     </p>
                 </div>
-                <div class="w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-2xl bg-orange-500 group-hover:bg-orange-600 text-white font-display font-bold text-base shadow-md shadow-orange-500/20 transition-colors">
-                    <span>دخول منصة الصغار</span>
-                    <span class="group-hover:-translate-x-1 transition-transform">←</span>
+                <div class="inline-flex items-center justify-center px-5 py-2.5 rounded-2xl bg-orange-500 group-hover:bg-orange-600 text-white font-bold text-sm transition">
+                    دخول منصة الصغار ←
                 </div>
             </a>
-        </section>
+        </div>
     </main>
 
-    <!-- Footer -->
-    <footer class="mt-auto py-4 px-4 text-center text-xs sm:text-sm font-bold text-slate-500 border-t border-slate-200/70 bg-white/85 backdrop-blur-sm">
+    <footer class="py-4 text-center text-xs font-bold text-slate-500 border-t border-slate-200/70 bg-white/80">
         إعداد الباحث: نبيل بوسالم • مشروع مرشح لجائزة رئيس الجمهورية للباحث المبتكر (دورة 2027)
     </footer>
 
